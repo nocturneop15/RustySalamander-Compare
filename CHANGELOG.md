@@ -1,6 +1,10 @@
 # Compare plugin: changelog
 
-The plugin's own versions, apart from the program's. Releases are tagged `compare-v<version>` in the RustySalamander repository.
+The plugin's own versions, apart from the program's. Releases are tagged `compare-v<version>` in this repository, RustySalamander-Compare (before 0.1.13-alpha, in the RustySalamander repository).
+
+## 0.1.13-alpha (2026-12-16)
+
+- **Released from its own repository:** the plugin now lives in [RustySalamander-Compare](https://github.com/nocturneop15/RustySalamander-Compare), and its updates come from there; this release is the bridge that moves an installed copy over. Nothing else changed.
 
 ## 0.1.12-alpha (2026-12-16)
 

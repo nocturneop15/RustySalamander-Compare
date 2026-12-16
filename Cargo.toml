@@ -2,7 +2,7 @@
 name = "sal-plugin-compare"
 description = "RustySalamander plugin: compares two files side by side, or two folders in the two panels"
 # the plugin's own version, apart from the program's
-version = "0.1.12-alpha"
+version = "0.1.13-alpha"
 edition = "2021"
 rust-version = "1.89"
 license = "GPL-2.0-or-later"

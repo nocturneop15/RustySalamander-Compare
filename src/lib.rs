@@ -71,7 +71,7 @@ export_plugin!(Compare);
 impl Plugin for Compare {
     const ID: &'static str = "compare";
     const VERSION: &'static str = env!("CARGO_PKG_VERSION");
-    const UPDATES: Updates = Updates { repo: "nocturneop15/RustySalamander", tag: "compare-v", changelog: "plugins/compare/CHANGELOG.md" };
+    const UPDATES: Updates = Updates { repo: "nocturneop15/RustySalamander-Compare", tag: "compare-v", changelog: "CHANGELOG.md" };
     const NAME: &'static str = n_("Compare");
     const DESCRIPTION: &'static str = n_("Compares two files side by side, or two folders in the two panels, with the differences marked. Start with Plugins → Compare.");
 
