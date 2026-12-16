@@ -1,0 +1,7 @@
+# How RustySalamander lists this plugin when the repository is added in
+# Settings → Plugins → Add repository… (see RustySalamander's docs/PLUGINS.md)
+id = "compare"
+tag = "compare-v"
+changelog = "CHANGELOG.md"
+name = { en = "Compare", cs = "Porovnat" }
+description = { en = "Compares two files side by side, or two folders in the two panels, with the differences marked.", cs = "Porovná dva soubory vedle sebe, nebo dvě složky v obou panelech, s vyznačenými rozdíly." }
